@@ -51,8 +51,6 @@ A web application for carpooling built with Django, Docker, PostgreSQL, and Ngin
 * **URL:** `http://whateverIp/admin`
 * **Note:** A dedicated admin page hasn't been created yet, so the project uses the default Django administration for now.
 * **Access:** Use the superuser credentials created during the setup steps.
-username - admin
-pass - admin@123
 
 ## Project Structure
 
